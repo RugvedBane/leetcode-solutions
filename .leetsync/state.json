@@ -1,23 +1,47 @@
 {
   "v": 1,
-  "updatedAt": 1798450682393,
+  "updatedAt": 1798450830073,
   "devices": {
     "ec6f8301-7767-47bd-9a53-be3da62c558f": {
-      "lastSeen": 1798450682029
+      "lastSeen": 1798450829686
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "19": {
+      "attempts": 1,
+      "bestMemory": "12.2 MB (Beats 19%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-28",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-28",
+      "folderName": "0019-Remove-Nth-Node-From-End-of-List",
+      "language": "Python",
+      "number": 19,
+      "slug": "remove-nth-node-from-end-of-list",
+      "solutionCount": 1,
+      "tags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "title": "Remove Nth Node From End of List",
+      "at": 1798450829686
+    }
+  },
+  "achievements": {
+    "first_blood": 1798450749621
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-28"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "c7fb941e-ebae-459d-ad00-d6f31bb234ac",
     "at": 1798448129656,
-    "name": null,
-    "nameAt": 0
+    "name": "TheNotorious",
+    "nameAt": 1798450693370
   }
 }
