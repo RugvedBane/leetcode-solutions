@@ -38,3 +38,15 @@
 <sub>Auto-synced by <strong>LeetSync</strong> · Built by <a href="https://deveshsamant.in/">Devesh Samant</a></sub>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/RugvedBane/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/RugvedBane/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+<!---LeetCode Topics End-->
