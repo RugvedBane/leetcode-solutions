@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "updatedAt": 1798450991110,
+  "updatedAt": 1798451132411,
   "devices": {
     "ec6f8301-7767-47bd-9a53-be3da62c558f": {
-      "lastSeen": 1798450990649
+      "lastSeen": 1798451131960
     }
   },
   "problems": {
     "19": {
-      "attempts": 1,
-      "bestMemory": "12.2 MB (Beats 19%)",
+      "attempts": 2,
+      "bestMemory": "12 MB (Beats 79%)",
       "bestRuntime": "0 ms (Beats 100%)",
       "date": "2026-12-28",
       "difficulty": "Medium",
@@ -18,13 +18,13 @@
       "language": "Python",
       "number": 19,
       "slug": "remove-nth-node-from-end-of-list",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Linked List",
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1798450990649
+      "at": 1798451131960
     }
   },
   "achievements": {
@@ -36,7 +36,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 1
+    "pushes": 2
   },
   "identity": {
     "installId": "c7fb941e-ebae-459d-ad00-d6f31bb234ac",
